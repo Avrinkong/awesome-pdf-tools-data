@@ -1,0 +1,12 @@
+name: "JPEG to PDF"
+description: "JPEG to PDF is a browser tool that turns JPG, PNG, WebP and HEIC photos, or existing PDFs, into one ordered PDF. It can reorder, rotate and extract pages, add page numbers and watermarks, compress to a target file size and set a password. The site says files are processed in the browser and not uploaded."
+source_url: "https://jpegtopdf.org/"
+category: "PDF Editors"
+tags:
+  - "free"
+  - "web"
+  - "online"
+  - "pdf-conversion"
+icon_url: "https://icons.duckduckgo.com/ip3/jpegtopdf.org.ico"
+markdown: "## Pricing\n\nFree. Conversion in the browser needs no account. The pricing page also lists subscriptions and credit packs for server-side AI tools, marked as paused.\n\n## Links\n\n- Website: <https://jpegtopdf.org/>\n- Merge JPG into one PDF: <https://jpegtopdf.org/merge-jpg-into-one-pdf>\n- HEIC to PDF: <https://jpegtopdf.org/heic-to-pdf>\n"
+updated_at: "2026-12-13 08:12"
