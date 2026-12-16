@@ -1,0 +1,13 @@
+name: "Docfaro ZUGFeRD Viewer"
+description: "Docfaro ZUGFeRD Viewer opens ZUGFeRD and Factur-X PDFs, displays the embedded invoice XML beside the PDF and lets users download the XML. The site says files are processed locally in the browser without upload."
+source_url: "https://docfaro.com/zugferd-viewer/"
+category: "PDF Parsing & Extraction"
+tags:
+  - "free"
+  - "web"
+  - "online"
+  - "pdf-viewer"
+  - "data-extraction"
+icon_url: "https://icons.duckduckgo.com/ip3/docfaro.com.ico"
+markdown: "## Pricing\n\nFree viewer; no account required.\n\n## Links\n\n- ZUGFeRD and Factur-X viewer: <https://docfaro.com/zugferd-viewer/>\n"
+updated_at: "2026-12-16 14:31"
